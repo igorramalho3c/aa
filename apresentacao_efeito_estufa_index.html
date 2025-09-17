@@ -1,0 +1,178 @@
+<!--
+Instruções rápidas para publicar no GitHub:
+1) Crie um novo repositório no GitHub (ex: "efeito-estufa-slides").
+2) Adicione este arquivo como `index.html` no repositório (pode fazer upload via web ou git).
+3) Ative GitHub Pages nas configurações do repositório: Branch = `main` (ou `gh-pages`), Pasta = `/(root)`; então a URL será https://<seunome>.github.io/<reponame>/
+4) Alternativa: usar um branch `gh-pages` e a ação do GitHub Pages.
+
+Este arquivo usa Reveal.js via CDN — nada mais é necessário. Edite os slides no <section> para personalizar.
+-->
+
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Efeito Estufa — Apresentação</title>
+
+  <!-- Reveal.js CSS (CDN) -->
+  <link rel="stylesheet" href="https://unpkg.com/reveal.js@4.4.0/dist/reveal.css">
+  <link rel="stylesheet" href="https://unpkg.com/reveal.js@4.4.0/dist/theme/solarized.css" id="theme">
+
+  <style>
+    /* Pequenos ajustes visuais */
+    .reveal .slides section { font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; }
+    .small { font-size: 0.8em; opacity: 0.9; }
+    .big-number { font-size: 2.4em; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- Slide 1: Título -->
+      <section>
+        <h1>Efeito Estufa</h1>
+        <p class="small">O que é, causas, consequências e como mitigar</p>
+        <p><em>Apresentação gerada para publicação em GitHub Pages</em></p>
+        <aside class="notes">Apresente-se rapidamente e diga por que o tema importa: impacto sobre clima, agricultura, saúde e economia.</aside>
+      </section>
+
+      <!-- Slide 2: Sumário -->
+      <section>
+        <h2>Sumário</h2>
+        <ul>
+          <li>O que é o efeito estufa?</li>
+          <li>Gases de efeito estufa (GEE)</li>
+          <li>Causas antrópicas e naturais</li>
+          <li>Consequências</li>
+          <li>Evidências científicas</li>
+          <li>Soluções e mitigação</li>
+          <li>Conclusão e referências</li>
+        </ul>
+        <aside class="notes">Mostre o plano da apresentação para orientar o público.</aside>
+      </section>
+
+      <!-- Slide 3: Definição -->
+      <section>
+        <h2>O que é o efeito estufa?</h2>
+        <p>Fenômeno natural em que certos gases presentes na atmosfera retêm parte do calor irradiado pela superfície terrestre, mantendo a temperatura média do planeta habitável.</p>
+        <p class="small">Sem o efeito estufa natural, a Terra seria cerca de 33°C mais fria.</p>
+        <aside class="notes">Explique diferença entre "efeito estufa" natural (necessário) e o "aquecimento global" causado pelo aumento de GEE.</aside>
+      </section>
+
+      <!-- Slide 4: Principais GEE -->
+      <section>
+        <h2>Principais gases de efeito estufa</h2>
+        <ul>
+          <li>Dióxido de carbono (CO₂) — queima de combustíveis fósseis, desmatamento</li>
+          <li>Metano (CH₄) — pecuária, aterros, produção de gás natural</li>
+          <li>Óxidos de nitrogênio (N₂O) — fertilizantes, processos industriais</li>
+          <li>Gases fluorados (HFCs, PFCs) — refrigeração e processos industriais</li>
+        </ul>
+        <aside class="notes">Comente sobre o potencial de aquecimento global (GWP) relativo — p.ex. metano é mais potente que CO₂ a curto prazo.</aside>
+      </section>
+
+      <!-- Slide 5: Causas -->
+      <section>
+        <h2>Causas do aumento dos GEE</h2>
+        <ol>
+          <li>Queima de carvão, petróleo e gás natural</li>
+          <li>Desmatamento e mudança no uso do solo</li>
+          <li>Atividades agropecuárias intensivas</li>
+          <li>Processos industriais e uso de refrigerantes</li>
+        </ol>
+        <aside class="notes">Destaque índices históricos de CO₂ (pré-industrial ~280 ppm vs atual >400 ppm) como contexto (cite números atualizados ao apresentar).</aside>
+      </section>
+
+      <!-- Slide 6: Consequências -->
+      <section>
+        <h2>Consequências do aquecimento</h2>
+        <ul>
+          <li>Aumento do nível do mar (derretimento de geleiras e expansão térmica)</li>
+          <li>Eventos climáticos extremos mais frequentes (secas, enchentes, ondas de calor)</li>
+          <li>Impactos na agricultura, biodiversidade e saúde humana</li>
+          <li>Impactos socioeconômicos e migrações</li>
+        </ul>
+        <aside class="notes">Use exemplos locais (se aplicar) e mostre gráficos se possível.</aside>
+      </section>
+
+      <!-- Slide 7: Evidências -->
+      <section>
+        <h2>Evidências científicas</h2>
+        <ul>
+          <li>Registros de temperatura global em aumento constante nas últimas décadas</li>
+          <li>Medidas de concentração de CO₂ em estações como Mauna Loa</li>
+          <li>Retrocesso de geleiras e redução do gelo marinho</li>
+          <li>Correlações entre atividades humanas e aumento de GEE</li>
+        </ul>
+        <aside class="notes">Se estiver apresentando para público técnico, mostre dados do IPCC e séries históricas.</aside>
+      </section>
+
+      <!-- Slide 8: O que podemos fazer (Mitigação) -->
+      <section>
+        <h2>Soluções e mitigação</h2>
+        <ul>
+          <li>Transição para energias renováveis (solar, eólica, hidrogênio verde)</li>
+          <li>Eficiência energética e eletrificação do transporte</li>
+          <li>Proteção e restauração de florestas — agricultura sustentável</li>
+          <li>Redução de emissões industriais e captura de carbono</li>
+          <li>Mudanças comportamentais: consumo consciente, redução do desperdício</li>
+        </ul>
+        <aside class="notes">Encoraje ações pessoais e coletivas; mostre políticas públicas eficazes como exemplos.</aside>
+      </section>
+
+      <!-- Slide 9: Exemplos práticos -->
+      <section>
+        <h2>Exemplos práticos</h2>
+        <ul>
+          <li>Instalação de painéis solares em empresas e residências</li>
+          <li>Transporte público e ciclovias para reduzir carros</li>
+          <li>Programas de reflorestamento e pagamento por serviços ambientais</li>
+        </ul>
+        <aside class="notes">Adapte para a realidade local do público: iniciativas municipais, ONGs, etc.</aside>
+      </section>
+
+      <!-- Slide 10: Conclusão -->
+      <section>
+        <h2>Conclusão</h2>
+        <p>O efeito estufa é um processo natural essencial, mas o aumento dos gases pela atividade humana intensificou o aquecimento global. Mitigar é possível com políticas públicas, tecnologia e mudanças de comportamento.</p>
+        <p class="small">Mensagem final: agir agora reduz riscos futuros e custos sociais/econômicos.</p>
+        <aside class="notes">Encerre com chamada à ação — envolver audiência em uma pequena tarefa ou reflexão.</aside>
+      </section>
+
+      <!-- Slide 11: Referências -->
+      <section>
+        <h2>Referências e leitura recomendada</h2>
+        <ul>
+          <li>IPCC — Relatórios de avaliação</li>
+          <li>NOAA — Observações de CO₂ (Mauna Loa)</li>
+          <li>Artigos científicos sobre GEE e mitigação</li>
+        </ul>
+        <p class="small">Insira links específicos no repositório README ou nas notas do apresentador.</p>
+        <aside class="notes">Se possível, inclua links diretos no repositório GitHub para facilitar o acesso.</aside>
+      </section>
+
+      <!-- Slide 12: Fim / Perguntas -->
+      <section>
+        <h2>Obrigado!</h2>
+        <p>Perguntas?</p>
+        <p class="small">Contato: seu.email@exemplo.com</p>
+        <aside class="notes">Abra para perguntas e discussões.</aside>
+      </section>
+
+    </div>
+  </div>
+
+  <!-- Reveal.js scripts -->
+  <script src="https://unpkg.com/reveal.js@4.4.0/dist/reveal.js"></script>
+  <script>
+    Reveal.initialize({
+      hash: true,
+      slideNumber: true,
+      overview: true,
+      transition: 'slide'
+    });
+  </script>
+</body>
+</html>
